@@ -1,0 +1,4 @@
+gradio==4.36.1
+numpy>=1.24
+opencv-python>=4.8
+Pillow>=8.0,<11.0

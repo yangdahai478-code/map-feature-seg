@@ -1,0 +1,12 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# SAM / PyTorch checkpoints（体积过大，请按 README 自行下载）
+*.pth
+
+# 运行输出（可按需保留样本后取消忽略）
+processed/
